@@ -17,8 +17,8 @@ namespace WorkTrack.API.Models
         [Required(ErrorMessage = "Department is required")]
         public string Department { get; set; } = string.Empty;
 
-        [Range(typeof(decimal), "0", "99999999.99",
-            ErrorMessage = "Invalid salary")]
+        [Range(typeof(decimal), "0.01", "99999999.99",
+     ErrorMessage = "Salary must be greater than zero")]
         public decimal Salary { get; set; }
     }
 }

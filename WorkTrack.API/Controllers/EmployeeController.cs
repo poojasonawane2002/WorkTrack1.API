@@ -38,7 +38,7 @@ namespace WorkTrack.API.Controllers
             var employee = _repository.GetById(id);
 
             if (employee == null)
-                return NotFound();
+                return NotFound(new { message = "Employee not found" });
 
             return Ok(employee);
         }
